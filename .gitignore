@@ -1,0 +1,32 @@
+## Скрытые файлы компиляции и сборки .NET
+bin/
+obj/
+/obj/
+/bin/
+.vs/
+*.vsidx
+
+## Временные файлы и артефакты сборки
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Файлы конфигурации и логи сборки Rider / VS Code / Visual Studio
+.idea/
+.vscode/
+*.suo
+*.ntvsca
+*.njsproj
+*.sln.docstates
+
+## Локальные папки данных Docker (чтобы база на 400к строк не летела в облако)
+pgdata/
+.user_data/
+
+## Файлы операционной системы
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
