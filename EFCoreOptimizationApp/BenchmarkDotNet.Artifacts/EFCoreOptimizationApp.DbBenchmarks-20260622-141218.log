@@ -1,0 +1,324 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 2 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1/" /p:OutDir="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0/" /p:OutputPath="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0/" /p:PublishDir="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\publish/" in D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1
+// command took 2.57 sec and exited with 0
+// start dotnet  build -c Release --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1/" /p:OutDir="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0/" /p:OutputPath="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0/" /p:PublishDir="D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\publish/" --output "D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0/" in D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1
+// command took 8.66 sec and exited with 0
+// ***** Done, took 00:00:11 (11.36 sec)   *****
+// Found 2 benchmarks:
+//   DbBenchmarks.EfCore_Select_Projection: DefaultJob
+//   DbBenchmarks.Dapper_Raw_Sql: DefaultJob
+
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Высокая производительность)
+// **************************
+// Benchmark: DbBenchmarks.EfCore_Select_Projection: DefaultJob
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet EFCoreOptimizationApp-DefaultJob-1.dll --anonymousPipes 1480 1468 --benchmarkName EFCoreOptimizationApp.DbBenchmarks.EfCore_Select_Projection --job Default --benchmarkId 0 in D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.9 (10.0.9, 10.0.926.27113), X64 RyuJIT x86-64-v2
+// GC=Non-concurrent Workstation
+// HardwareIntrinsics=AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=128
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 342100.00 ns, 342.1000 us/op
+WorkloadJitting  1: 1 op, 1851460600.00 ns, 1.8515 s/op
+
+OverheadJitting  2: 1 op, 700.00 ns, 700.0000 ns/op
+WorkloadJitting  2: 1 op, 19173800.00 ns, 19.1738 ms/op
+
+OverheadJitting  3: 16 op, 1247100.00 ns, 77.9438 us/op
+WorkloadJitting  3: 16 op, 179810300.00 ns, 11.2381 ms/op
+
+WorkloadPilot    1: 16 op, 187940700.00 ns, 11.7463 ms/op
+WorkloadPilot    2: 32 op, 360350300.00 ns, 11.2609 ms/op
+WorkloadPilot    3: 64 op, 739316100.00 ns, 11.5518 ms/op
+
+OverheadWarmup   1: 64 op, 1400.00 ns, 21.8750 ns/op
+OverheadWarmup   2: 64 op, 1100.00 ns, 17.1875 ns/op
+OverheadWarmup   3: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadWarmup   4: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadWarmup   5: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadWarmup   6: 64 op, 1000.00 ns, 15.6250 ns/op
+
+OverheadActual   1: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual   2: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual   3: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual   4: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual   5: 64 op, 1100.00 ns, 17.1875 ns/op
+OverheadActual   6: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual   7: 64 op, 1300.00 ns, 20.3125 ns/op
+OverheadActual   8: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual   9: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual  10: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual  11: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual  12: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual  13: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual  14: 64 op, 1100.00 ns, 17.1875 ns/op
+OverheadActual  15: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual  16: 64 op, 1300.00 ns, 20.3125 ns/op
+OverheadActual  17: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual  18: 64 op, 1300.00 ns, 20.3125 ns/op
+OverheadActual  19: 64 op, 1500.00 ns, 23.4375 ns/op
+OverheadActual  20: 64 op, 1100.00 ns, 17.1875 ns/op
+
+WorkloadWarmup   1: 64 op, 716823500.00 ns, 11.2004 ms/op
+WorkloadWarmup   2: 64 op, 725041000.00 ns, 11.3288 ms/op
+WorkloadWarmup   3: 64 op, 715595100.00 ns, 11.1812 ms/op
+WorkloadWarmup   4: 64 op, 716314400.00 ns, 11.1924 ms/op
+WorkloadWarmup   5: 64 op, 766345000.00 ns, 11.9741 ms/op
+WorkloadWarmup   6: 64 op, 723993000.00 ns, 11.3124 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 64 op, 698154600.00 ns, 10.9087 ms/op
+WorkloadActual   2: 64 op, 740367900.00 ns, 11.5682 ms/op
+WorkloadActual   3: 64 op, 743912600.00 ns, 11.6236 ms/op
+WorkloadActual   4: 64 op, 705247600.00 ns, 11.0195 ms/op
+WorkloadActual   5: 64 op, 736087500.00 ns, 11.5014 ms/op
+WorkloadActual   6: 64 op, 713978600.00 ns, 11.1559 ms/op
+WorkloadActual   7: 64 op, 710611600.00 ns, 11.1033 ms/op
+WorkloadActual   8: 64 op, 709670200.00 ns, 11.0886 ms/op
+WorkloadActual   9: 64 op, 711032300.00 ns, 11.1099 ms/op
+WorkloadActual  10: 64 op, 708322800.00 ns, 11.0675 ms/op
+WorkloadActual  11: 64 op, 706251600.00 ns, 11.0352 ms/op
+WorkloadActual  12: 64 op, 702608500.00 ns, 10.9783 ms/op
+WorkloadActual  13: 64 op, 764160000.00 ns, 11.9400 ms/op
+WorkloadActual  14: 64 op, 714345700.00 ns, 11.1617 ms/op
+WorkloadActual  15: 64 op, 705924800.00 ns, 11.0301 ms/op
+WorkloadActual  16: 64 op, 745254600.00 ns, 11.6446 ms/op
+WorkloadActual  17: 64 op, 702321100.00 ns, 10.9738 ms/op
+WorkloadActual  18: 64 op, 702377900.00 ns, 10.9747 ms/op
+WorkloadActual  19: 64 op, 719278300.00 ns, 11.2387 ms/op
+
+// AfterActualRun
+WorkloadResult   1: 64 op, 698153400.00 ns, 10.9086 ms/op
+WorkloadResult   2: 64 op, 740366700.00 ns, 11.5682 ms/op
+WorkloadResult   3: 64 op, 743911400.00 ns, 11.6236 ms/op
+WorkloadResult   4: 64 op, 705246400.00 ns, 11.0195 ms/op
+WorkloadResult   5: 64 op, 736086300.00 ns, 11.5013 ms/op
+WorkloadResult   6: 64 op, 713977400.00 ns, 11.1559 ms/op
+WorkloadResult   7: 64 op, 710610400.00 ns, 11.1033 ms/op
+WorkloadResult   8: 64 op, 709669000.00 ns, 11.0886 ms/op
+WorkloadResult   9: 64 op, 711031100.00 ns, 11.1099 ms/op
+WorkloadResult  10: 64 op, 708321600.00 ns, 11.0675 ms/op
+WorkloadResult  11: 64 op, 706250400.00 ns, 11.0352 ms/op
+WorkloadResult  12: 64 op, 702607300.00 ns, 10.9782 ms/op
+WorkloadResult  13: 64 op, 714344500.00 ns, 11.1616 ms/op
+WorkloadResult  14: 64 op, 705923600.00 ns, 11.0301 ms/op
+WorkloadResult  15: 64 op, 745253400.00 ns, 11.6446 ms/op
+WorkloadResult  16: 64 op, 702319900.00 ns, 10.9737 ms/op
+WorkloadResult  17: 64 op, 702376700.00 ns, 10.9746 ms/op
+WorkloadResult  18: 64 op, 719277100.00 ns, 11.2387 ms/op
+// GC:  0 0 0 1510080 64
+// Threading:  128 0 64
+
+// AfterAll
+// Benchmark Process 10196 has exited with code 0.
+
+Mean = 11.177 ms, StdErr = 0.056 ms (0.50%), N = 18, StdDev = 0.239 ms
+Min = 10.909 ms, Q1 = 11.022 ms, Median = 11.096 ms, Q3 = 11.219 ms, Max = 11.645 ms
+IQR = 0.197 ms, LowerFence = 10.726 ms, UpperFence = 11.515 ms
+ConfidenceInterval = [10.953 ms; 11.400 ms] (CI 99.9%), Margin = 0.223 ms (2.00% of Mean)
+Skewness = 0.93, Kurtosis = 2.28, MValue = 2
+
+// ** Remained 1 (50,0 %) benchmark(s) to run. Estimated finish 2026-06-22 14:13 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Высокая производительность)
+// **************************
+// Benchmark: DbBenchmarks.Dapper_Raw_Sql: DefaultJob
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet EFCoreOptimizationApp-DefaultJob-1.dll --anonymousPipes 1520 1512 --benchmarkName EFCoreOptimizationApp.DbBenchmarks.Dapper_Raw_Sql --job Default --benchmarkId 1 in D:\ef-optimization-sandbox\EFCoreOptimizationApp\bin\Release\net10.0\EFCoreOptimizationApp-DefaultJob-1\bin\Release\net10.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.9 (10.0.9, 10.0.926.27113), X64 RyuJIT x86-64-v2
+// GC=Non-concurrent Workstation
+// HardwareIntrinsics=AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=128
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 290200.00 ns, 290.2000 us/op
+WorkloadJitting  1: 1 op, 441124700.00 ns, 441.1247 ms/op
+
+OverheadJitting  2: 1 op, 800.00 ns, 800.0000 ns/op
+WorkloadJitting  2: 1 op, 12739400.00 ns, 12.7394 ms/op
+
+OverheadJitting  3: 16 op, 1231400.00 ns, 76.9625 us/op
+WorkloadJitting  3: 16 op, 168322200.00 ns, 10.5201 ms/op
+
+WorkloadPilot    1: 16 op, 170776500.00 ns, 10.6735 ms/op
+WorkloadPilot    2: 32 op, 347441200.00 ns, 10.8575 ms/op
+WorkloadPilot    3: 64 op, 673599400.00 ns, 10.5250 ms/op
+
+OverheadWarmup   1: 64 op, 1500.00 ns, 23.4375 ns/op
+OverheadWarmup   2: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadWarmup   3: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadWarmup   4: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadWarmup   5: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadWarmup   6: 64 op, 800.00 ns, 12.5000 ns/op
+
+OverheadActual   1: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual   2: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual   3: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual   4: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual   5: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual   6: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual   7: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual   8: 64 op, 800.00 ns, 12.5000 ns/op
+OverheadActual   9: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual  10: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual  11: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual  12: 64 op, 1200.00 ns, 18.7500 ns/op
+OverheadActual  13: 64 op, 800.00 ns, 12.5000 ns/op
+OverheadActual  14: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual  15: 64 op, 1000.00 ns, 15.6250 ns/op
+OverheadActual  16: 64 op, 700.00 ns, 10.9375 ns/op
+OverheadActual  17: 64 op, 2800.00 ns, 43.7500 ns/op
+OverheadActual  18: 64 op, 900.00 ns, 14.0625 ns/op
+OverheadActual  19: 64 op, 800.00 ns, 12.5000 ns/op
+OverheadActual  20: 64 op, 800.00 ns, 12.5000 ns/op
+
+WorkloadWarmup   1: 64 op, 668697600.00 ns, 10.4484 ms/op
+WorkloadWarmup   2: 64 op, 699603300.00 ns, 10.9313 ms/op
+WorkloadWarmup   3: 64 op, 715877000.00 ns, 11.1856 ms/op
+WorkloadWarmup   4: 64 op, 672059300.00 ns, 10.5009 ms/op
+WorkloadWarmup   5: 64 op, 674292400.00 ns, 10.5358 ms/op
+WorkloadWarmup   6: 64 op, 692999500.00 ns, 10.8281 ms/op
+WorkloadWarmup   7: 64 op, 671924900.00 ns, 10.4988 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 64 op, 659671600.00 ns, 10.3074 ms/op
+WorkloadActual   2: 64 op, 700890500.00 ns, 10.9514 ms/op
+WorkloadActual   3: 64 op, 654175900.00 ns, 10.2215 ms/op
+WorkloadActual   4: 64 op, 662592800.00 ns, 10.3530 ms/op
+WorkloadActual   5: 64 op, 666209700.00 ns, 10.4095 ms/op
+WorkloadActual   6: 64 op, 657197000.00 ns, 10.2687 ms/op
+WorkloadActual   7: 64 op, 648422800.00 ns, 10.1316 ms/op
+WorkloadActual   8: 64 op, 650388200.00 ns, 10.1623 ms/op
+WorkloadActual   9: 64 op, 652038000.00 ns, 10.1881 ms/op
+WorkloadActual  10: 64 op, 660330300.00 ns, 10.3177 ms/op
+WorkloadActual  11: 64 op, 692032800.00 ns, 10.8130 ms/op
+WorkloadActual  12: 64 op, 662653400.00 ns, 10.3540 ms/op
+WorkloadActual  13: 64 op, 712099000.00 ns, 11.1265 ms/op
+WorkloadActual  14: 64 op, 692446800.00 ns, 10.8195 ms/op
+WorkloadActual  15: 64 op, 661732400.00 ns, 10.3396 ms/op
+WorkloadActual  16: 64 op, 654899800.00 ns, 10.2328 ms/op
+WorkloadActual  17: 64 op, 680813200.00 ns, 10.6377 ms/op
+WorkloadActual  18: 64 op, 686294900.00 ns, 10.7234 ms/op
+WorkloadActual  19: 64 op, 668820300.00 ns, 10.4503 ms/op
+WorkloadActual  20: 64 op, 673305800.00 ns, 10.5204 ms/op
+WorkloadActual  21: 64 op, 664479800.00 ns, 10.3825 ms/op
+WorkloadActual  22: 64 op, 654308700.00 ns, 10.2236 ms/op
+WorkloadActual  23: 64 op, 658273100.00 ns, 10.2855 ms/op
+
+// AfterActualRun
+WorkloadResult   1: 64 op, 659670650.00 ns, 10.3074 ms/op
+WorkloadResult   2: 64 op, 700889550.00 ns, 10.9514 ms/op
+WorkloadResult   3: 64 op, 654174950.00 ns, 10.2215 ms/op
+WorkloadResult   4: 64 op, 662591850.00 ns, 10.3530 ms/op
+WorkloadResult   5: 64 op, 666208750.00 ns, 10.4095 ms/op
+WorkloadResult   6: 64 op, 657196050.00 ns, 10.2687 ms/op
+WorkloadResult   7: 64 op, 648421850.00 ns, 10.1316 ms/op
+WorkloadResult   8: 64 op, 650387250.00 ns, 10.1623 ms/op
+WorkloadResult   9: 64 op, 652037050.00 ns, 10.1881 ms/op
+WorkloadResult  10: 64 op, 660329350.00 ns, 10.3176 ms/op
+WorkloadResult  11: 64 op, 692031850.00 ns, 10.8130 ms/op
+WorkloadResult  12: 64 op, 662652450.00 ns, 10.3539 ms/op
+WorkloadResult  13: 64 op, 692445850.00 ns, 10.8195 ms/op
+WorkloadResult  14: 64 op, 661731450.00 ns, 10.3396 ms/op
+WorkloadResult  15: 64 op, 654898850.00 ns, 10.2328 ms/op
+WorkloadResult  16: 64 op, 680812250.00 ns, 10.6377 ms/op
+WorkloadResult  17: 64 op, 686293950.00 ns, 10.7233 ms/op
+WorkloadResult  18: 64 op, 668819350.00 ns, 10.4503 ms/op
+WorkloadResult  19: 64 op, 673304850.00 ns, 10.5204 ms/op
+WorkloadResult  20: 64 op, 664478850.00 ns, 10.3825 ms/op
+WorkloadResult  21: 64 op, 654307750.00 ns, 10.2236 ms/op
+WorkloadResult  22: 64 op, 658272150.00 ns, 10.2855 ms/op
+// GC:  0 0 0 305704 64
+// Threading:  64 0 64
+
+// AfterAll
+// Benchmark Process 7644 has exited with code 0.
+
+Mean = 10.413 ms, StdErr = 0.050 ms (0.48%), N = 22, StdDev = 0.233 ms
+Min = 10.132 ms, Q1 = 10.242 ms, Median = 10.346 ms, Q3 = 10.503 ms, Max = 10.951 ms
+IQR = 0.261 ms, LowerFence = 9.850 ms, UpperFence = 10.895 ms
+ConfidenceInterval = [10.223 ms; 10.603 ms] (CI 99.9%), Margin = 0.190 ms (1.82% of Mean)
+Skewness = 0.9, Kurtosis = 2.55, MValue = 2
+
+// ** Remained 0 (0,0 %) benchmark(s) to run. Estimated finish 2026-06-22 14:13 (0h 0m from now) **
+Successfully reverted power plan (GUID: 381b4222-f694-41f0-9685-ff5bb260df2e FriendlyName: Сбалансированная)
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts\results\EFCoreOptimizationApp.DbBenchmarks-report.csv
+  BenchmarkDotNet.Artifacts\results\EFCoreOptimizationApp.DbBenchmarks-report-github.md
+  BenchmarkDotNet.Artifacts\results\EFCoreOptimizationApp.DbBenchmarks-report.html
+
+// * Detailed results *
+DbBenchmarks.EfCore_Select_Projection: DefaultJob
+Runtime = .NET 10.0.9 (10.0.9, 10.0.926.27113), X64 RyuJIT x86-64-v2; GC = Non-concurrent Workstation
+Mean = 11.177 ms, StdErr = 0.056 ms (0.50%), N = 18, StdDev = 0.239 ms
+Min = 10.909 ms, Q1 = 11.022 ms, Median = 11.096 ms, Q3 = 11.219 ms, Max = 11.645 ms
+IQR = 0.197 ms, LowerFence = 10.726 ms, UpperFence = 11.515 ms
+ConfidenceInterval = [10.953 ms; 11.400 ms] (CI 99.9%), Margin = 0.223 ms (2.00% of Mean)
+Skewness = 0.93, Kurtosis = 2.28, MValue = 2
+-------------------- Histogram --------------------
+[10.789 ms ; 11.187 ms) | @@@@@@@@@@@@@
+[11.187 ms ; 11.453 ms) | @
+[11.453 ms ; 11.693 ms) | @@@@
+---------------------------------------------------
+
+DbBenchmarks.Dapper_Raw_Sql: DefaultJob
+Runtime = .NET 10.0.9 (10.0.9, 10.0.926.27113), X64 RyuJIT x86-64-v2; GC = Non-concurrent Workstation
+Mean = 10.413 ms, StdErr = 0.050 ms (0.48%), N = 22, StdDev = 0.233 ms
+Min = 10.132 ms, Q1 = 10.242 ms, Median = 10.346 ms, Q3 = 10.503 ms, Max = 10.951 ms
+IQR = 0.261 ms, LowerFence = 9.850 ms, UpperFence = 10.895 ms
+ConfidenceInterval = [10.223 ms; 10.603 ms] (CI 99.9%), Margin = 0.190 ms (1.82% of Mean)
+Skewness = 0.9, Kurtosis = 2.55, MValue = 2
+-------------------- Histogram --------------------
+[10.022 ms ; 10.425 ms) | @@@@@@@@@@@@@@@
+[10.425 ms ; 10.838 ms) | @@@@@@
+[10.838 ms ; 11.061 ms) | @
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.15.8, Windows 10 (10.0.19045.6466/22H2/2022Update)
+AMD FX(tm)-8320 3.50GHz, 1 CPU, 8 logical and 4 physical cores
+.NET SDK 10.0.301
+  [Host]     : .NET 10.0.9 (10.0.9, 10.0.926.27113), X64 RyuJIT x86-64-v2
+  DefaultJob : .NET 10.0.9 (10.0.9, 10.0.926.27113), X64 RyuJIT x86-64-v2
+
+
+| Method                   | Mean     | Error    | StdDev   | Allocated |
+|------------------------- |---------:|---------:|---------:|----------:|
+| EfCore_Select_Projection | 11.18 ms | 0.223 ms | 0.239 ms |  23.04 KB |
+| Dapper_Raw_Sql           | 10.41 ms | 0.190 ms | 0.233 ms |   4.67 KB |
+
+// * Hints *
+Outliers
+  DbBenchmarks.EfCore_Select_Projection: Default -> 1 outlier  was  removed (11.94 ms)
+  DbBenchmarks.Dapper_Raw_Sql: Default           -> 1 outlier  was  removed (11.13 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:50 (50.77 sec), executed benchmarks: 2
+
+Global total time: 00:01:03 (63.7 sec), executed benchmarks: 2
+// * Artifacts cleanup *
+Artifacts cleanup is finished
